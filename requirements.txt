@@ -1,0 +1,14 @@
+# Notebook runtime
+notebook>=7,<8
+
+# Workflow, LLM, and vector search
+langchain>=0.3,<2
+langchain-community>=0.3,<1
+langchain-core>=0.3,<2
+langchain-text-splitters>=0.3,<2
+langchain-google-genai>=2,<5
+langgraph>=0.2,<2
+faiss-cpu>=1.8,<2
+pypdf>=4,<7
+python-dotenv>=1,<2
+pydantic>=2,<3
